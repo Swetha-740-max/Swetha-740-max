@@ -27,14 +27,6 @@ Python, Streamlit, Ollama, LLaMA 3.2 and NLP.
 
 "View Project" (https://github.com/Swetha-740-max/ai-resume-builder)
 
-2. Air Pollution Monitoring System
-
-"View Project" (https://github.com/Swetha-740-max/air-pollution-monitoring-system)
-
-3. KFC Django Clone
-
-"View Project" (https://github.com/Swetha-740-max/kfc-django-clone)
-
 Career Goal
 
 To start my career as a software developer and continuously improve my technical skills through real-world projects.
